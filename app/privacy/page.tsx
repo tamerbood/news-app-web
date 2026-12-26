@@ -1,3 +1,5 @@
+import LumziqPrivacyPolicy from '../components/LumziqPrivacyPolicy';
+
 export default function PrivacyPolicyPage() {
   return (
     <main className="mada-page min-h-screen bg-transparent">
@@ -12,6 +14,9 @@ export default function PrivacyPolicyPage() {
           </p>
 
           <nav aria-label="App-specific privacy policies" className="mt-5 flex flex-wrap gap-3 text-sm">
+            <a href="#lumziq-privacy" className="font-semibold text-blue-600 underline-offset-4 hover:underline">
+              LUMZIQ privacy / خصوصية LUMZIQ
+            </a>
             <a href="#riwaq-pdf-privacy" className="font-semibold text-blue-600 underline-offset-4 hover:underline">
               Riwaq PDF privacy
             </a>
@@ -669,6 +674,7 @@ export default function PrivacyPolicyPage() {
                 </p>
               </div>
             </section>
+            <LumziqPrivacyPolicy />
           </div>
         </div>
       </div>
