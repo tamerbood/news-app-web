@@ -1,4 +1,5 @@
 import LumziqPrivacyPolicy from '../components/LumziqPrivacyPolicy';
+import WordHuntPrivacyPolicy from './WordHuntPrivacyPolicy';
 
 export default function PrivacyPolicyPage() {
   return (
@@ -14,6 +15,7 @@ export default function PrivacyPolicyPage() {
           </p>
 
           <nav aria-label="App-specific privacy policies" className="mt-5 flex flex-wrap gap-3 text-sm">
+            <a href="#word-hunt-privacy" className="font-semibold text-blue-600 underline-offset-4 hover:underline">Word Hunt privacy / خصوصية Word Hunt</a>
             <a href="#lumziq-privacy" className="font-semibold text-blue-600 underline-offset-4 hover:underline">
               LUMZIQ privacy / خصوصية LUMZIQ
             </a>
@@ -674,6 +676,7 @@ export default function PrivacyPolicyPage() {
                 </p>
               </div>
             </section>
+            <WordHuntPrivacyPolicy />
             <LumziqPrivacyPolicy />
           </div>
         </div>
