@@ -25,6 +25,7 @@ export default function PrivacyPolicyPage() {
             <a href="#cvmada-privacy" className="font-semibold text-blue-600 underline-offset-4 hover:underline">
               CVMada privacy / خصوصية CVMada
             </a>
+            <a href="/privacy/mysti-jewels" className="font-semibold text-blue-600 underline-offset-4 hover:underline">Mysti Jewels privacy / خصوصية Mysti Jewels</a>
           </nav>
 
           <div className="mt-8 space-y-8 text-gray-700">

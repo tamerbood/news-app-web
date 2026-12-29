@@ -17,6 +17,11 @@ const sections = [
     enBody: 'The game may display Google AdMob ads. Google and its partners may process advertising or device identifiers, IP addresses, ad interactions and diagnostics to deliver, measure and secure ads, and to personalize them where permitted. The game uses Google consent tools where applicable. Available ad privacy options can be opened in game settings.',
   },
   {
+    ar: 'خدمات ألعاب Google Play', en: 'Google Play Games Services',
+    arBody: 'على Android، تتصل اللعبة بخدمات ألعاب Google Play للتحقق من حالة اتصال ملف ألعاب Play وإتاحة الاتصال به. تعالج Google بيانات ملف ألعاب Play وفق سياسة خصوصيتها. يبقى حساب Word Hunt وتقدمه مستقلين عن ملف ألعاب Play.',
+    enBody: 'On Android, the game connects to Google Play Games Services to check the Play Games profile connection status and allow connection. Google processes Play Games profile data under its privacy policy. The Word Hunt account and progress remain separate from the Play Games profile.',
+  },
+  {
     ar: 'المشتريات', en: 'Purchases',
     arBody: 'تتولى Google Play معالجة الدفع للمشتريات التي تتم عبرها. ترسل اللعبة معلومات المنتج ورمز الشراء للتحقق من المعاملة، وقد يحتفظ الخادم بمعرّف الطلب وحالة الشراء وسجل منح العناصر لمنع تكرارها. لا تتلقى اللعبة بيانات بطاقة الدفع الكاملة.',
     enBody: 'Google Play handles payment for purchases made through it. The game sends product information and purchase tokens for verification. The server may retain order identifiers, purchase status and grant records to prevent duplicate grants. The game does not receive full payment-card details.',
